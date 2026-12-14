@@ -1,56 +1,42 @@
-## Delivery pipeline
+<!-- Repo name must be exactly darksamurai1890/darksamurai1890. Keep banner.svg beside this file. -->
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=darksamurai1890"><img src="https://www.gitskins.com/api/section/hero?username=darksamurai1890&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150586662%3Fv%3D4" alt="darksamurai1890 hero visual" /></a>
+  <img src="./banner.svg" alt="darksamurai1890 - black hole banner" width="100%">
 </p>
-
-**build space io** · Frontend or full-stack engineer
-
-## Operating principles
-
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = remote
-PUBLIC_REPOS = 5
-COMMUNITY   = 0 followers</code></pre>
-
-Building useful things and learning in public.
-
-## Uptime in motion
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=darksamurai1890&theme=github-dark" alt="darksamurai1890 contribution activity" />
+  <a href="https://darksamurai1890.github.io"><img src="https://img.shields.io/badge/site-open-ff8a3d?style=for-the-badge&labelColor=05030a" alt="Site"></a>
+  <a href="https://github.com/darksamurai1890"><img src="https://img.shields.io/badge/GitHub-follow-ffe2b8?style=for-the-badge&logo=github&labelColor=05030a" alt="GitHub"></a>
 </p>
 
-## Service signals
+## About
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=darksamurai1890&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150586662%3Fv%3D4" alt="darksamurai1890 stats visual" />
+**darksamurai1890** - frontend and full-stack engineer, working remote. Building useful things and learning in public.
+Interfaces plus the hardware behind them: ESP32 displays, STM32 signal processing, computer vision.
+
+## Skills
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-05030a?style=flat-square&logo=javascript&logoColor=ffe2b8" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-05030a?style=flat-square&logo=python&logoColor=ffb066" alt="Python">
+  <img src="https://img.shields.io/badge/C++-05030a?style=flat-square&logo=cplusplus&logoColor=6ea8ff" alt="C++">
+  <img src="https://img.shields.io/badge/MATLAB-05030a?style=flat-square&logoColor=ff8a3d" alt="MATLAB">
+  <img src="https://img.shields.io/badge/ESP32-05030a?style=flat-square&logo=espressif&logoColor=ffe2b8" alt="ESP32">
+  <img src="https://img.shields.io/badge/STM32-05030a?style=flat-square&logo=stmicroelectronics&logoColor=6ea8ff" alt="STM32">
 </p>
 
-<p><code>23 contributions</code> · <code>1 day streak</code></p>
+## Projects
 
-## Infrastructure shipped
-
-- **[darksamurai1890](https://github.com/darksamurai1890/darksamurai1890)** — Featured public work · ⭐ 0
-- **[BikeNav](https://github.com/darksamurai1890/BikeNav)** — A Bluetooth-based motorcycle navigation display using ESP32 and Google Maps notifications. · ⭐ 0
-- **[esp32-face-recognition-modle-](https://github.com/darksamurai1890/esp32-face-recognition-modle-)** — Featured public work · ⭐ 0
-- **[TDOA-Localization-System](https://github.com/darksamurai1890/TDOA-Localization-System)** — Real-time acoustic localization system using TDOA and GCC-PHAT algorithms. This repository contains the STM32 firmware for digital signal processing and the Python/MATLAB logic for 3D spatial mapping of sound sources. · ⭐ 0
-- **[gesture-game-controller](https://github.com/darksamurai1890/gesture-game-controller)** — A computer vision-based system that allows users to control games using real-time hand gestures captured through a camera. The project interprets gestures and maps them to in-game actions, enabling touch-free and intuitive gameplay. · ⭐ 0
-
-## Platform toolkit
-
-<p><code>darksamurai1890@github:~$ toolbox --list</code></p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=darksamurai1890&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150586662%3Fv%3D4" alt="darksamurai1890 stack visual" />
+<p>
+  <a href="https://github.com/darksamurai1890/BikeNav"><img src="https://github-readme-stats.vercel.app/api/pin/?username=darksamurai1890&repo=BikeNav&theme=radical&bg_color=05030a&border_color=241d3a&title_color=ffe2b8&text_color=9a90b8&icon_color=ff8a3d" alt="BikeNav"></a>
+  <a href="https://github.com/darksamurai1890/TDOA-Localization-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=darksamurai1890&repo=TDOA-Localization-System&theme=radical&bg_color=05030a&border_color=241d3a&title_color=ffe2b8&text_color=9a90b8&icon_color=ff8a3d" alt="TDOA-Localization-System"></a>
+  <a href="https://github.com/darksamurai1890/gesture-game-controller"><img src="https://github-readme-stats.vercel.app/api/pin/?username=darksamurai1890&repo=gesture-game-controller&theme=radical&bg_color=05030a&border_color=241d3a&title_color=ffe2b8&text_color=9a90b8&icon_color=ff8a3d" alt="gesture-game-controller"></a>
+  <a href="https://github.com/darksamurai1890/esp32-face-recognition-modle-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=darksamurai1890&repo=esp32-face-recognition-modle-&theme=radical&bg_color=05030a&border_color=241d3a&title_color=ffe2b8&text_color=9a90b8&icon_color=ff8a3d" alt="esp32-face-recognition-modle-"></a>
 </p>
 
-## Keep it moving
+## Stats
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=darksamurai1890&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150586662%3Fv%3D4" alt="darksamurai1890 social visual" />
+<p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=darksamurai1890&show_icons=true&hide_border=true&bg_color=05030a&title_color=ffe2b8&text_color=9a90b8&icon_color=ff8a3d&ring_color=ff8a3d" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darksamurai1890&layout=compact&hide_border=true&bg_color=05030a&title_color=ffe2b8&text_color=9a90b8" alt="Top languages">
 </p>
-
-<a href="https://github.com/darksamurai1890">GitHub</a>
-
-<p align="center"><sub>build space io · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=darksamurai1890">GitSkins</a></sub></p>
